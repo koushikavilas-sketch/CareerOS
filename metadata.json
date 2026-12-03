@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "AI-Powered Career Operating System uniting career discovery, adaptive roadmaps, proof-of-learning, GitHub verification, ATS identity, and interview prep through a unified Career Graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
